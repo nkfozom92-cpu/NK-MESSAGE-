@@ -14,8 +14,8 @@ public class MainActivity extends Activity {
     private WebView webView;
     private PermissionRequest pendingRequest;
 
-    private static final String SERVER =
-        "https://nk-message.onrender.com";
+   private static final String SERVER =
+    "file:///android_asset/nk_messenger.html";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
